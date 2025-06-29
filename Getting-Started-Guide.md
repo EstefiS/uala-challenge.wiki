@@ -29,7 +29,7 @@ Este método levanta la aplicación completa con sus dependencias reales (Postgr
 
 1.  **Clona el repositorio:**
     ```bash
-    git clone [https://github.com/EstefiS/uala-challenge.git](https://github.com/EstefiS/uala-challenge.git)
+    git clone https://github.com/EstefiS/uala-challenge.git
     cd uala-challenge
     ```
 
@@ -39,7 +39,7 @@ Este método levanta la aplicación completa con sus dependencias reales (Postgr
     docker-compose up --build
     ```
 
-3.  ¡Listo! La API estará corriendo en `http://localhost:8080`.
+3.  La API estará corriendo en `http://localhost:8080`.
 
 ### 2. Localmente (Modo `dev` con Mocks)
 
